@@ -1,0 +1,4 @@
+/* Metro Driver. Copyright (c) 2026 WFV LLC. Licensed under the GNU General Public License v2 or later. */
+#mdrv-alerts{position:fixed;right:16px;bottom:16px;z-index:100000;display:flex;flex-direction:column;gap:8px;max-width:360px}
+.mdrv-alert{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #c3c8d0;border-left:6px solid #0a7d3e;border-radius:6px;padding:10px 12px;box-shadow:0 4px 14px rgba(0,0,0,.18);font-size:13px;line-height:1.35}
+.mdrv-alert span{flex:1}.mdrv-alert-x{border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:#5b6472;padding:0 2px}

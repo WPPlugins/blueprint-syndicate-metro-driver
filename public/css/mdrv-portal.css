@@ -1,0 +1,41 @@
+/* Metro Driver. Copyright (c) 2026 WFV LLC. Licensed under the GNU General Public License v2 or later. */
+:root{--bg:#f5f6f8;--fg:#14171c;--card:#fff;--mut:#5b6472;--line:#dfe3e9;--err:#b42318;--ok:#0a7d3e;--warn:#9a5b00;--link:#1d4ed8}
+@media (prefers-color-scheme:dark){:root[data-theme=auto]{--bg:#0e1116;--fg:#eceff4;--card:#171b22;--mut:#9aa4b2;--line:#2a313c;--err:#ff8a80;--ok:#5ad08a;--warn:#ffb74d;--link:#8ab4ff}}
+:root[data-theme=dark]{--bg:#0e1116;--fg:#eceff4;--card:#171b22;--mut:#9aa4b2;--line:#2a313c;--err:#ff8a80;--ok:#5ad08a;--warn:#ffb74d;--link:#8ab4ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:env(safe-area-inset-bottom);-webkit-text-size-adjust:100%}
+h1{font-size:1.4rem;margin:.2em 0}h2{font-size:1.2rem;margin:.6em 0}h3{margin:.2em 0 .6em}
+a{color:var(--link)}
+.mdrv-top{display:flex;align-items:center;gap:.6rem;padding:.7rem 1rem;padding-top:calc(.7rem + env(safe-area-inset-top));background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.mdrv-top strong{flex:1}.mdrv-logo-sm{height:28px}.mdrv-logo{max-height:56px;margin:0 auto 1rem;display:block}
+main{padding:1rem;max-width:640px;margin:0 auto}
+.mdrv-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;margin:.7rem 0}
+.mdrv-narrow{max-width:420px;margin:2rem auto}.mdrv-login main,.mdrv-login .mdrv-card{text-align:left}
+label{display:block;margin:.6rem 0;font-weight:600}input[type=text],input[type=email],input[type=password],input[type=tel],select,textarea{display:block;width:100%;min-height:44px;padding:.6rem .7rem;margin-top:.25rem;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+.mdrv-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.6rem 1.1rem;border-radius:12px;border:0;background:var(--mdrv-accent,#2563eb);color:#fff;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;margin:.3rem .3rem .3rem 0}
+.mdrv-btn:disabled{opacity:.5}.mdrv-sm{min-height:44px;padding:.4rem .8rem;font-size:.92rem}.mdrv-ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.mdrv-icon,.mdrv-link{background:none;border:0;color:inherit;font:inherit;min-width:44px;min-height:44px;cursor:pointer}.mdrv-link{color:var(--mdrv-accent,#2563eb);text-align:left;padding:0}
+.mdrv-alert{color:#fff;padding:.7rem .9rem;border-radius:10px;font-weight:700;margin:.5rem 0}.mdrv-alert-danger{background:#d63638}.mdrv-alert-warn{background:#b26200}.mdrv-alert-info{background:#8a2be2}
+.mdrv-muted{color:var(--mut)}.mdrv-err{color:var(--err)}.mdrv-note{color:var(--warn)}
+.mdrv-msg{margin:.5rem 1rem;padding:.7rem 1rem;border-radius:10px;background:var(--card);border:1px solid var(--line)}.mdrv-msg.mdrv-err{border-color:var(--err)}
+.mdrv-clockbar[hidden],.mdrv-row[hidden],.mdrv-btn[hidden]{display:none}.mdrv-clockbar{display:flex;align-items:center;gap:.6rem;justify-content:space-between;margin:.6rem 1rem;padding:.7rem 1rem;border-radius:12px;background:var(--card);border:1px solid var(--warn);font-weight:700}
+.mdrv-tiles{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.mdrv-tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;color:inherit;font:inherit;text-align:left;min-height:84px;cursor:pointer}.mdrv-tile b{display:block;font-size:1.8rem}
+.mdrv-order{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem;margin:.6rem 0;position:relative}.mdrv-order-head{display:flex;justify-content:space-between;align-items:center}
+.mdrv-order input[type=checkbox]{width:24px;height:24px;float:left;margin:2px .7rem 0 0}
+.mdrv-chip{display:inline-block;padding:.15rem .6rem;border-radius:999px;font-size:.85rem;font-weight:700;border:1px solid var(--line)}.mdrv-pay-collect{color:var(--warn);border-color:var(--warn)}.mdrv-pay-paid{color:var(--ok);border-color:var(--ok)}.mdrv-pay-due{color:var(--err);border-color:var(--err)}
+.mdrv-bar{display:flex;flex-wrap:wrap;gap:.2rem;align-items:center;margin:.6rem 0}.mdrv-row{display:flex;align-items:center;gap:.5rem}.mdrv-row input{width:auto!important;min-height:0!important;margin:0!important}
+.mdrv-stops{padding-left:1.2rem}.mdrv-stops li{display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.mdrv-badge{margin-left:.5rem;background:var(--mdrv-accent,#2563eb);color:#fff;border-radius:999px;padding:0 .5rem}
+.mdrv-menu{background:var(--card);border-bottom:1px solid var(--line);display:flex;flex-direction:column}.mdrv-menu[hidden]{display:none}.mdrv-menu-item{min-height:48px;text-align:left;padding:0 1rem;background:none;border:0;border-top:1px solid var(--line);color:inherit;font:inherit}
+.mdrv-sheet{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;z-index:20}.mdrv-sheet[hidden]{display:none}.mdrv-sheet-in{background:var(--card);width:100%;padding:1rem;border-radius:18px 18px 0 0;padding-bottom:calc(1rem + env(safe-area-inset-bottom))}
+.mdrv-map{height:220px;border-radius:12px;overflow:hidden;margin:.6rem 0}.mdrv-host{font-weight:800;font-size:1.2rem}
+[data-mdrv-card=tracking] .mdrv-tr-on,[data-mdrv-card=tracking] .mdrv-tr-off{margin-left:.4rem}[data-mdrv-card=tracking].is-on{border-color:var(--ok)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--mdrv-accent,#2563eb);outline-offset:2px}
+@media (min-width:480px){.mdrv-tiles{grid-template-columns:repeat(3,1fr)}}
+/* Right-to-left languages: mirror the physical sides. Addresses and other mixed lines take their direction from their own text. */
+[dir=rtl] .mdrv-link,[dir=rtl] .mdrv-tile,[dir=rtl] .mdrv-menu-item{text-align:right}
+[dir=rtl] .mdrv-order input[type=checkbox]{float:right;margin:2px 0 0 .7rem}
+[dir=rtl] .mdrv-stops{padding-left:0;padding-right:1.2rem}
+[dir=rtl] .mdrv-badge{margin-left:0;margin-right:.5rem}
+[dir=rtl] [data-mdrv-card=tracking] .mdrv-tr-on,[dir=rtl] [data-mdrv-card=tracking] .mdrv-tr-off{margin-left:0;margin-right:.4rem}
+[dir=rtl] .mdrv-addr,[dir=rtl] .mdrv-muted,[dir=rtl] .mdrv-stops li>span:first-child,[dir=rtl] .mdrv-note{unicode-bidi:plaintext}
